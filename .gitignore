@@ -1,0 +1,33 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+ENV/
+
+# Cache y bytecode de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de configuración de editores/IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Distribución / empaquetado (por si acaso)
+build/
+dist/
+*.egg-info/
+
+# NOTA: outputs/ e images/ se dejan sin ignorar a propósito,
+# para que el repositorio incluya las imágenes de entrada y
+# los resultados generados (parte de la entrega del laboratorio).
